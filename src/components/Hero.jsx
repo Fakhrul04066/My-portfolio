@@ -32,9 +32,9 @@ const Hero = () => {
           <h1 className="text-4xl font-semibold leading-tight tracking-tight text-slate-900 dark:text-white sm:text-5xl lg:text-7xl">
             {portfolioData.personal.name}
           </h1>
-          <div className="mt-4 flex min-h-[2.5rem] items-center text-xl font-semibold text-cyan-600 dark:text-cyan-400 sm:text-2xl">
+          <div className="mt-4 flex flex-wrap gap-3 min-h-[2.5rem] items-center text-xl font-semibold text-cyan-600 dark:text-cyan-400 sm:text-2xl">
             {rolePhrases.map((role, index) => (
-              <motion.span key={role} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.15 * index, duration: 0.4 }} className="inline-block">
+              <motion.span key={role} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.15 * index, duration: 0.4 }} className="inline-flex rounded-full bg-cyan-100 px-3 py-1 text-sm text-cyan-700 dark:bg-cyan-900/60 dark:text-cyan-200 sm:text-base">
                 {role}
               </motion.span>
             ))}
