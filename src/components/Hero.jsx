@@ -4,10 +4,10 @@ import { portfolioData } from '../data/portfolioData';
 
 const rolePhrases = [
   'Aspiring Software Engineer',
-  'CSE Student',
-  'Web Developer',
-  'Flutter Developer',
-  'Competitive Programmer',
+  ' CSE Student',
+  ' Web Developer',
+  ' Flutter Developer',
+  ' Competitive Programmer',
 ];
 
 const socialIcons = {

@@ -21,7 +21,7 @@ export const portfolioData = {
     codechef: 'https://www.codechef.com/users/artists_66',
   },
   assets: {
-    profileImage: '/profile.jpg',
+    profileImage: '/profile.png',
     cv: '/MD_Fakhrul_Hasan_CV.pdf',
   },
   navigation: [
