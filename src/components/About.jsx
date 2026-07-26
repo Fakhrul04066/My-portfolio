@@ -6,7 +6,6 @@ const infoCards = [
   { title: 'University', value: portfolioData.personal.university, icon: GraduationCap },
   { title: 'Current location', value: portfolioData.personal.location, icon: MapPin },
   { title: 'Expected graduation', value: portfolioData.personal.graduationYear, icon: CalendarRange },
-  { title: 'Current CGPA', value: portfolioData.personal.cgpa, icon: Sparkles },
   { title: 'Availability', value: portfolioData.personal.availability, icon: BriefcaseBusiness },
 ];
 

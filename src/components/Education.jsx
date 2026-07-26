@@ -25,7 +25,6 @@ const Education = () => {
               <h3 className="mt-4 text-2xl font-semibold text-slate-900 dark:text-white">{education.institution}</h3>
             </div>
             <div className="rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200">
-              <p className="font-semibold">CGPA: {education.cgpa}</p>
               <p className="mt-1">Expected: {education.expectedGraduation}</p>
             </div>
           </div>
