@@ -7,11 +7,10 @@ export const portfolioData = {
     email: 'u2204066@student.cuet.ac.bd',
     phone: '+880 1857-490036',
     graduationYear: '2027',
-    cgpa: '3.60 / 4.00',
     university: 'Chittagong University of Engineering & Technology',
     availability: 'Open to internships and entry-level opportunities',
     summary:
-      'Computer Science & Engineering student at CUET with a CGPA of 3.60 out of 4.00. I enjoy solving programming problems, building web and mobile applications, and developing backend systems with databases. I am seeking software engineering internships and entry-level opportunities where I can contribute, learn quickly, and build reliable, user-focused products.',
+      'Computer Science & Engineering student at CUET. I enjoy solving programming problems, building web and mobile applications, and developing backend systems with databases. I am seeking software engineering internships and entry-level opportunities where I can contribute, learn quickly, and build reliable, user-focused products.',
   },
   socialLinks: {
     github: 'https://github.com/Fakhrul04066',
@@ -38,7 +37,7 @@ export const portfolioData = {
     institution: 'Chittagong University of Engineering & Technology (CUET)',
     location: 'Chattogram, Bangladesh',
     expectedGraduation: '2027',
-    cgpa: '3.60 / 4.00',
+    
     coursework: [
       'Data Structures and Algorithms',
       'Object-Oriented Programming',
