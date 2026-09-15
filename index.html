@@ -1,24 +1,372 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Portfolio of MD Fakhrul Hasan, a Computer Science and Engineering student at CUET with experience in web development, Flutter, backend development, databases, shell scripting, and competitive programming." />
-    <meta name="keywords" content="MD Fakhrul Hasan, portfolio, software engineer, web developer, flutter developer, competitive programming" />
-    <meta name="author" content="MD Fakhrul Hasan" />
-    <meta property="og:title" content="MD Fakhrul Hasan | Software Engineering Portfolio" />
-    <meta property="og:description" content="Portfolio of MD Fakhrul Hasan, a Computer Science and Engineering student at CUET with experience in web development, Flutter, backend development, databases, shell scripting, and competitive programming." />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="/profile.jpg" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="MD Fakhrul Hasan | Software Engineering Portfolio" />
-    <meta name="twitter:description" content="Portfolio of MD Fakhrul Hasan, a Computer Science and Engineering student at CUET with experience in web development, Flutter, backend development, databases, shell scripting, and competitive programming." />
-    <link rel="canonical" href="https://example.com" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>MD Fakhrul Hasan | Software Engineering Portfolio</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of MD Fakhrul Hasan, a CUET Computer Science and Engineering student and software engineering intern candidate building Flutter/Firebase and Node.js/Express applications." />
+  <meta name="keywords" content="MD Fakhrul Hasan, CUET, software engineering intern, Flutter, Firebase, Node.js, Express.js, JavaScript, Python, competitive programming" />
+  <meta name="author" content="MD Fakhrul Hasan" />
+  <meta name="theme-color" content="#07111f" />
+  <meta property="og:title" content="MD Fakhrul Hasan | Portfolio" />
+  <meta property="og:description" content="CUET CSE student building role-based web and Flutter applications with practical backend, cloud, testing, and advisory AI features." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://my-portfolio-fakhrul3.vercel.app/" />
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/225889821?v=4" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="MD Fakhrul Hasan | Portfolio" />
+  <meta name="twitter:description" content="Portfolio featuring Flutter/Firebase, Node.js/Express, Python, and competitive programming work." />
+  <link rel="canonical" href="https://my-portfolio-fakhrul3.vercel.app/" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>MD Fakhrul Hasan | Portfolio</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "MD Fakhrul Hasan",
+    "jobTitle": "Computer Science and Engineering Student",
+    "email": "mailto:fakhrulof02@gmail.com",
+    "telephone": "+8801857490036",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Chattogram",
+      "addressCountry": "Bangladesh"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Chittagong University of Engineering and Technology"
+    },
+    "url": "https://my-portfolio-fakhrul3.vercel.app/",
+    "sameAs": [
+      "https://github.com/Fakhrul04066",
+      "https://www.linkedin.com/in/md-fakhrul-hasan-412845406/",
+      "https://codeforces.com/profile/No_Code_02",
+      "https://leetcode.com/u/Fakhrul066/",
+      "https://www.codechef.com/users/artists_66"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="MD Fakhrul Hasan — home">
+        <span class="brand-mark" aria-hidden="true">FH</span>
+        <span class="brand-copy"><strong>MD Fakhrul Hasan</strong></span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#problem-solving">Problem Solving</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <a class="button button-small button-primary desktop-cv" href="assets/MD_Fakhrul_Hasan_Updated_CV.pdf" download>Download CV</a>
+        <button class="icon-button" id="themeToggle" type="button" aria-label="Switch color theme" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true">☾</span>
+        </button>
+        <button class="icon-button menu-button" id="menuButton" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero section" id="home">
+      <div class="hero-orb hero-orb-one" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-two" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-pill"><span class="status-dot" aria-hidden="true"></span> Open to software engineering & full-stack internships</div>
+          <p class="eyebrow">Computer Science & Engineering · CUET</p>
+          <h1>I build practical software for real workflows.</h1>
+          <p class="hero-lead">I’m <strong>MD Fakhrul Hasan</strong>, a CSE student at CUET and software engineering intern candidate. My strongest work combines role-based applications, backend APIs, cloud services, testing, and user-focused product flows.</p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore Projects <span aria-hidden="true">→</span></a>
+            <a class="button button-secondary" href="assets/MD_Fakhrul_Hasan_Updated_CV.pdf" download>Download Resume</a>
+          </div>
+
+          <div class="hero-links" aria-label="Professional profiles">
+            <a href="https://github.com/Fakhrul04066" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/md-fakhrul-hasan-412845406/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a href="mailto:fakhrulof02@gmail.com">Email</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel reveal" aria-label="Profile summary">
+          <div class="profile-frame">
+            <img class="profile-image" src="https://avatars.githubusercontent.com/u/225889821?v=4" alt="MD Fakhrul Hasan" onerror="this.hidden=true;document.getElementById('profileFallback').hidden=false" />
+            <div class="profile-fallback" id="profileFallback" hidden>FH</div>
+          </div>
+          <div class="profile-content">
+            <p class="profile-kicker">Software Engineering Intern Candidate</p>
+            <h2>MD Fakhrul Hasan</h2>
+            <p>Chattogram, Bangladesh · Expected graduation 2027</p>
+            <div class="profile-stats" aria-label="Quick facts">
+              <div><strong>2</strong><span>Flagship DSW systems</span></div>
+              <div><strong>3</strong><span>Competitive profiles</span></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Core technologies">
+      <div class="container trust-items">
+        <span>C++</span><span>Python</span><span>JavaScript</span><span>Node.js</span><span>Express.js</span><span>Flutter</span><span>Firebase</span><span>SQL</span><span>Git & GitHub</span>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container two-column-section">
+        <div class="section-heading reveal">
+          <p class="section-label">ABOUT</p>
+          <h2>Engineering mindset first, tools second.</h2>
+        </div>
+        <div class="about-copy reveal">
+          <p>I’m studying Computer Science and Engineering at <strong>Chittagong University of Engineering & Technology (CUET)</strong>. I enjoy turning requirements into working software, especially where authentication, data flow, user roles, and business processes need to fit together cleanly.</p>
+          <p>My current portfolio shows practical work across Flutter/Firebase, Node.js/Express, REST APIs, authentication, testing, deployment, databases, and competitive programming. I’m looking for an internship where I can contribute to real engineering work while improving through code review, collaboration, and production-minded development.</p>
+
+          <div class="value-grid">
+            <article class="mini-card">
+              <span class="mini-number">01</span>
+              <h3>Product workflows</h3>
+              <p>Role-based flows, status transitions, notifications, audit history, and service tracking.</p>
+            </article>
+            <article class="mini-card">
+              <span class="mini-number">02</span>
+              <h3>Backend foundations</h3>
+              <p>REST APIs, JWT/bcrypt authorization, Firebase services, data modeling, and validation.</p>
+            </article>
+            <article class="mini-card">
+              <span class="mini-number">03</span>
+              <h3>Problem solving</h3>
+              <p>Regular practice in algorithms, implementation, debugging, and competitive programming.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="education">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label">EDUCATION</p>
+          <h2>Computer Science & Engineering at CUET</h2>
+          <p>B.Sc. in Computer Science and Engineering · Expected 2027</p>
+        </div>
+
+        <article class="education-card reveal">
+          <div class="education-primary">
+            <div class="education-badge" aria-hidden="true">CUET</div>
+            <div>
+              <p class="muted-label">Chittagong University of Engineering & Technology</p>
+              <h3>B.Sc. in Computer Science and Engineering</h3>
+              <p>Chattogram, Bangladesh</p>
+            </div>
+          </div>
+          <div class="coursework">
+            <span>Data Structures & Algorithms</span>
+            <span>Object-Oriented Programming</span>
+            <span>Database Management Systems</span>
+            <span>Operating Systems</span>
+            <span>Computer Networks</span>
+            <span>Software Engineering</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label">TECHNICAL SKILLS</p>
+          <h2>Skills backed by coursework and project work.</h2>
+          <p>I keep future-learning topics separate from current skills so this portfolio reflects what I can actually discuss and demonstrate today.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-icon">{ }</div>
+            <h3>Languages</h3>
+            <div class="chip-list"><span>C++</span><span>Python</span><span>JavaScript</span><span>Dart</span><span>C#</span><span>Bash</span><span>SQL</span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon">API</div>
+            <h3>Web & Backend</h3>
+            <div class="chip-list"><span>HTML</span><span>CSS</span><span>Node.js</span><span>Express.js</span><span>REST APIs</span><span>JWT</span><span>bcrypt</span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon">APP</div>
+            <h3>Mobile, Cloud & AI</h3>
+            <div class="chip-list"><span>Flutter</span><span>Firebase Auth</span><span>Cloud Firestore</span><span>Firebase Storage</span><span>Firebase App Check</span><span>Gemini / Firebase AI Logic</span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon">DEV</div>
+            <h3>Tools & Deployment</h3>
+            <div class="chip-list"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Android Studio</span><span>Postman</span><span>MySQL</span><span>Vercel</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="projects">
+      <div class="container">
+        <div class="section-heading light reveal">
+          <p class="section-label">FEATURED PROJECTS</p>
+          <h2>Projects that show end-to-end engineering work.</h2>
+          <p>These descriptions are aligned with the current GitHub repositories and my updated CV.</p>
+        </div>
+
+        <div class="featured-projects">
+          <article class="featured-project reveal">
+            <div class="project-topline">
+              <span class="project-number">01</span>
+              <span class="project-type">Flutter · Firebase · Advisory AI</span>
+            </div>
+            <div class="project-layout">
+              <div class="project-main">
+                <p class="project-eyebrow">CUET Directorate of Students' Welfare — student portfolio project</p>
+                <h3>CUET DSW Smart Service App</h3>
+                <p class="project-summary">A Flutter + Firebase platform for student services and staff operations. It supports service requests, complaints, document handling, assignment, tracking, notifications, history, audit logging, analytics, and advisory Gemini features.</p>
+                <div class="project-actions">
+                  <a class="button button-light" href="https://github.com/Fakhrul04066/cuet-dsw-smart-service-app" target="_blank" rel="noreferrer">View GitHub Repository ↗</a>
+                </div>
+              </div>
+              <div class="project-details">
+                <h4>What it demonstrates</h4>
+                <ul class="feature-list">
+                  <li><span>Workflow</span> Student + staff role-aware service request lifecycle</li>
+                  <li><span>Cloud</span> Firebase Auth, Firestore, Storage, security rules, and App Check</li>
+                  <li><span>Operations</span> Officer assignment, status tracking, notifications, audit history, and analytics</li>
+                  <li><span>AI</span> Advisory priority prediction, duplicate detection, image evidence analysis, helpdesk, and aggregated insights</li>
+                </ul>
+                <div class="project-tech"><span>Flutter</span><span>Dart</span><span>Firebase</span><span>Firestore</span><span>Storage</span><span>Gemini</span></div>
+              </div>
+            </div>
+            <p class="project-disclaimer">Portfolio/student system; official administrative decisions remain human-controlled and this is not presented as an official CUET production deployment.</p>
+          </article>
+
+          <article class="featured-project reveal">
+            <div class="project-topline">
+              <span class="project-number">02</span>
+              <span class="project-type">JavaScript · Node.js · Express · Vercel</span>
+            </div>
+            <div class="project-layout">
+              <div class="project-main">
+                <p class="project-eyebrow">Role-based web application</p>
+                <h3>CUET DSW Smart Service Portal</h3>
+                <p class="project-summary">A responsive web portal with a JavaScript frontend and Node.js/Express backend for student services, staff review, director decisions, hall-transfer handling, notifications, audit history, and room allocation.</p>
+                <div class="project-actions">
+                  <a class="button button-light" href="https://github.com/Fakhrul04066/CUET_DSW_Website" target="_blank" rel="noreferrer">View GitHub Repository ↗</a>
+                  <a class="button button-light" href="https://cuet-dsw-website.vercel.app" target="_blank" rel="noreferrer">Open Live Website ↗</a>
+                </div>
+              </div>
+              <div class="project-details">
+                <h4>What it demonstrates</h4>
+                <ul class="feature-list">
+                  <li><span>Roles</span> Student, DSW Officer, DSW Director, and Hall Provost workflows</li>
+                  <li><span>Backend</span> Express routes, JWT authorization, bcrypt password hashing, and protected APIs</li>
+                  <li><span>Workflow</span> Correction/resubmission, review, approval/rejection, certificate issuance, and room allocation</li>
+                  <li><span>Quality</span> Automated validation/tests and Vercel-ready portfolio/demo configuration</li>
+                </ul>
+                <div class="project-tech"><span>JavaScript</span><span>Node.js</span><span>Express.js</span><span>JWT</span><span>bcrypt</span><span>Vercel</span></div>
+              </div>
+            </div>
+            <p class="project-disclaimer">Student/portfolio project; the repository explicitly distinguishes its demo deployment from an official institutional production system.</p>
+          </article>
+        </div>
+
+        <div class="secondary-project-grid">
+          <article class="secondary-project reveal">
+            <div class="secondary-head"><span class="secondary-icon">$</span><span>Bash / Shell Scripting</span></div>
+            <h3>Super Shop Management System</h3>
+            <p>Terminal-based admin, employee, and customer workflows for inventory, sales, orders, wallet payments, and feedback with input validation and file-based persistence.</p>
+            <a href="https://github.com/Fakhrul04066/Super_Shop_Management" target="_blank" rel="noreferrer">Repository ↗</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="problem-solving">
+      <div class="container two-column-section problem-section">
+        <div class="section-heading reveal">
+          <p class="section-label">PROBLEM SOLVING</p>
+          <h2>Competitive programming as engineering practice.</h2>
+          <p>I use regular problem solving to sharpen implementation speed, debugging, complexity analysis, and pattern recognition.</p>
+        </div>
+        <div class="problem-content reveal">
+          <div class="platform-list">
+            <a href="https://codeforces.com/profile/No_Code_02" target="_blank" rel="noreferrer"><strong>Codeforces</strong><span>Contest practice & algorithmic problem solving</span><b>↗</b></a>
+            <a href="https://leetcode.com/u/Fakhrul066/" target="_blank" rel="noreferrer"><strong>LeetCode</strong><span>Interview-style data structures & algorithms</span><b>↗</b></a>
+            <a href="https://www.codechef.com/users/artists_66" target="_blank" rel="noreferrer"><strong>CodeChef</strong><span>Competitive programming & contests</span><b>↗</b></a>
+          </div>
+          <div class="topic-panel">
+            <h3>Problem types I practice</h3>
+            <div class="chip-list"><span>Arrays</span><span>Strings</span><span>Implementation</span><span>Mathematics</span><span>Sorting</span><span>Binary Search</span><span>Prefix Sums</span><span>Two Pointers</span><span>Sliding Window</span><span>Greedy</span><span>Bit Manipulation</span><span>Dynamic Programming</span><span>Trees</span><span>Graphs</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="contact">
+      <div class="container contact-layout">
+        <div class="contact-copy reveal">
+          <p class="section-label">CONTACT</p>
+          <h2>Looking for a software engineering intern?</h2>
+          <p>I’m open to software engineering and full-stack internship opportunities where I can contribute to real products, learn from experienced engineers, and keep improving my engineering fundamentals.</p>
+          <div class="contact-links">
+            <a href="mailto:fakhrulof02@gmail.com"><span>Email</span><strong>fakhrulof02@gmail.com</strong></a>
+            <a href="tel:+8801857490036"><span>Phone</span><strong>+880 1857-490036</strong></a>
+            <div><span>Location</span><strong>Chattogram, Bangladesh</strong></div>
+          </div>
+          <div class="contact-actions">
+            <button class="button button-secondary" id="copyEmail" type="button">Copy email</button>
+            <a class="button button-primary" href="assets/MD_Fakhrul_Hasan_Updated_CV.pdf" download>Download CV</a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-header">
+            <span>Quick message</span>
+            <small>Opens your email app — no data is stored by this website.</small>
+          </div>
+          <div class="form-row">
+            <label for="name">Name<input id="name" name="name" autocomplete="name" required /></label>
+            <label for="email">Email<input id="email" name="email" type="email" autocomplete="email" required /></label>
+          </div>
+          <label for="subject">Subject<input id="subject" name="subject" required /></label>
+          <label for="message">Message<textarea id="message" name="message" rows="6" minlength="20" required></textarea></label>
+          <button class="button button-primary" type="submit">Prepare Email</button>
+          <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-main">
+      <div>
+        <a class="brand footer-brand" href="#home"><span class="brand-mark">FH</span><span class="brand-copy"><strong>MD Fakhrul Hasan</strong><small>CSE Student · Software Engineering Intern Candidate</small></span></a>
+      </div>
+      <div class="footer-nav" aria-label="Footer links">
+        <a href="https://github.com/Fakhrul04066" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/md-fakhrul-hasan-412845406/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="mailto:fakhrulof02@gmail.com">Email</a>
+        <button id="backToTop" type="button">Back to top ↑</button>
+      </div>
+    </div>
+    <div class="container footer-bottom">© <span id="year"></span> MD Fakhrul Hasan. Built as a lightweight static portfolio.</div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
 </html>
